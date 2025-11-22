@@ -1,0 +1,19 @@
+{
+  "name": "@appneural/cli-document",
+  "version": "0.0.3",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "peerDependencies": {
+    "@appneural/cli-core": "*",
+    "@appneural/cli-shared": "*"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@appneural/cli-shared": "^0.0.7"
+  }
+}
